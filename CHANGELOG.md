@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.3
+
+Antennas and a meal limit for KSA build version 2026.12.7.6067, validated against that build and needing it. KSA 2026.12.7.6067 gives an uncrewed vehicle control only while it has a signal, so the Avionics Box and the Crew Cabin now have a built-in antenna with a range power of 1,000 km and a relay power of 5 W, which reaches a ground station up to 500,000 km away. The game also made meals ten times denser, so the Crew Cabin now has a limit of 27 meals and keeps the supply of earlier builds (two kittens for 4.5 days). Part IDs, shapes, colliders and masses are the same as in 1.1.2. This version does not work on older KSA builds, because the game drops the part rows with the new data; use 1.1.2 there.
+
 ## 1.1.2
 
 - Mark the mod as compatible with KSA 2026.11.25.5949. No functional changes.

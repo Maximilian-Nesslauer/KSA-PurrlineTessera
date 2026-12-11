@@ -67,8 +67,9 @@
     </InertMasses>
     <Components Modify="Extend">
       <!-- Four days for two kittens: eight kitten-days of oxygen and water, and 27 meals and 6 LiOH canisters
-           in the lockers under the seats. -->
-      <Habitat Key="Cabin">
+           in the lockers under the seats. MaxMeals keeps the 27 meals (two kittens, 4.5 days, 3 meals a day),
+           because the game fills the storage volume with meals up to MaxMeals, and its default has no limit. -->
+      <Habitat Key="Cabin" MaxMeals="27">
         <HabitableVolume M3="2.2" />
         <StorageVolume M3="0.063" />
         <LocationAsmb X="0.85" />
@@ -161,6 +162,12 @@
         <Consumed W="10" />
       </PowerConsumer>
       <Control />
+      <!-- An S-band link like the stock Mk1 Command Pod, 500,000 km to a ground station. The crew needs no
+           signal while it is able, but a cabin with an incapacitated crew is controlled like a probe. -->
+      <Antenna>
+        <RangePower Km="1000" />
+        <RelayConsumed W="5" />
+      </Antenna>
     </Components>
     <Grabs Modify="Extend">
       <Grab Key="rung1">

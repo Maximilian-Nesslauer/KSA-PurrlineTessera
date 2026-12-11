@@ -4,7 +4,7 @@ A modular lunar lander kit for [Kitten Space Agency](https://ahwoo.com/app/10000
 
 ## Compatibility
 
-Validated against KSA build version **2026.11.25.5949**.
+Validated against KSA build version **2026.12.7.6067**. Needs KSA 2026.12.7.6067 or newer; on KSA 2026.11.25.5949 use Tessera 1.1.2.
 
 ![A lander built from Tessera parts](images/example-hero.png)
 
@@ -50,9 +50,9 @@ Original parts and looks on one sheet: [images/parts/all-parts.jpg](images/parts
 
 The tanks hold the true volume of their shape, so a stock tank of the same size holds about four times as much.
 
-Use the Avionics Box for uncrewed control. Its avionics have a radiation tolerance of 300 Gy, an upset dose of 270 mSv and 1 g/cm2 of shielding.
+Use the Avionics Box for uncrewed control. Its avionics have a radiation tolerance of 300 Gy, an upset dose of 270 mSv and 1 g/cm2 of shielding. It has a built-in antenna with a range power of 1,000 km and a relay power of 5 W, which reaches a ground station up to 500,000 km away, so an uncrewed lander keeps its signal at the Moon.
 
-The Crew Cabin provides control when an able crew member is aboard. It has a 905 kg polyethylene storm shelter liner. A full cabin carries about 7.13 kg of air, 25.62 kg of water and 27 meals, enough for about four days with two kittens.
+The Crew Cabin provides control when an able crew member is aboard. It has the same antenna as the Avionics Box, for a cabin whose crew cannot act. It has a 905 kg polyethylene storm shelter liner. A full cabin carries about 6.98 kg of air, 25.62 kg of water and 27 meals, enough for about four days with two kittens.
 
 ## Building a lander
 
