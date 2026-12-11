@@ -20,6 +20,12 @@
     </Diameters>
     <Components Modify="Extend">
       <Control />
+      <!-- Lander avionics with an S-band link like the stock Mk1 Lander: 500,000 km to a ground station, so a
+           lander without crew keeps its signal at the Moon. -->
+      <Antenna>
+        <RangePower Km="1000" />
+        <RelayConsumed W="5" />
+      </Antenna>
       <Battery>
         <MaximumCapacity J="720000" />
       </Battery>
